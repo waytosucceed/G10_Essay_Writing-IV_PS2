@@ -1,0 +1,41 @@
+{
+  "heading": "G10Essay Writing Part IV(Writing)",
+  "topics": [
+    {
+      "heading": "Essay Writing Part IV(Writing)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence using the word “Abate,” which means – To lessen, diminish, or reduce something harmful.",
+          "text_area": "",
+          "answer": ["The torrential rain began to abate, leaving only a gentle drizzle across the rooftops."]
+        },
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence using the word “Erudition,” which means – Deep, extensive knowledge gained through study or scholarship.",
+          "text_area": "",
+          "answer": ["Her commentary on classical literature revealed an astonishing erudition that silenced even the most sceptical audience."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence using the word “Enervation,” which means – A state of exhaustion, weakness, or loss of vitality.",
+          "text_area": "",
+          "answer": ["After the marathon, a profound enervation settled over his body, making every step feel impossibly heavy."]
+        },
+        
+        {
+          "questionNo": 4,
+          "type": "long",
+          "question": "Write an argumentative essay (two body paragraphs) on the following prompt:<br><i><u><b>Should a school have a library?</i></u></b>",
+          "text_area": "",
+          "answer": [""]
+        }
+
+
+      ]
+    }
+  ]
+}
